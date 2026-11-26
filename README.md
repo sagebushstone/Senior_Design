@@ -8,16 +8,17 @@ There will be a crime map web application that UC students will be able to check
 This is limited to the city of Cincinnati and UC students. This is a web app so it will not have real-time location tracking via GPS. Also, the data for the app is currently planned to be a historical view of crime data, not of live updates.
 
 - Needs: Historical view of crime displayed on map, filterable on recency/location/type
-- Wants: Accessible by UC students, navigation/route plotting
+- Wants: Accessible by UC students, "routing" via GPS
 - Nice-to-haves: Location-specific alert texts sent manually by admin
 
 ### Communication Plan
 The team will meet weekly via Teams for standup. Additionally, communication will occur in a Teams channel. All members will actively respond to the chat.
 
 ### Timeline/Milestones
+(updated 11/26/26 to match current implementation progress)
  - Basic crime map implementation
  - Filtering (by location, type of crime, distance, etc.)
- - Routing/Navigation
+ - "Routing" (User GPS and heatmap)
 
 1.) Project Planning & Research: Aug 24-Sep 20
 
@@ -27,18 +28,19 @@ The team will meet weekly via Teams for standup. Additionally, communication wil
 
 4.) Crime map feature development: Oct 16-Nov 15
 
-5.) User GPS location on map development: Nov 16-Dec 1
+6.) Map node filters (location + crime type + recency) development: Nov 16-Dec 1
 
-6.) Map node filters (location + crime type + recency) development: Jan 11-Feb 1
+5.) User GPS location on map development: Dec 1-Jan 1
 
-7.) Other visualizations feature development: Feb 2-Feb 20
+7.) Other visualizations (heatmap) feature development: Jan 2-Feb 2
 
-8.) Nightly incremental data load/Cloud setup development: Feb 21-Mar 10
+8.) Nightly incremental data load/Cloud setup development: Feb 3-Mar 10
 
 ### Tools
-- C# (backend)
-- React and ASP.net (frontend)
-- AWS (cloud hosting the data, potentially via SQL Server on EC2)
+- C#/ASP.NET 8 (backend)
+- React (frontend)
+- AWS Lambda and Amazon RDS for SQL Server
+- Cincinnati Reported Crimes API
 
 ### Roles and Responsibilities
 <small> All group members share responsibility, but the member assigned to each category will be in charge of making sure things are going smoothly and timely in said area. </small>
@@ -51,4 +53,4 @@ The team will meet weekly via Teams for standup. Additionally, communication wil
 The data we are utilizing is a constraint in and of itself. Each data point is automatically randomized within a small location for privacy reasons. However, it will still work as a good proof of concept, especially when identifying general areas that may appear less safe.
 
 ### System Diagram
-![System Diagram](<System Diagram v1.png>)
+![System Diagram](<Senior Design Architecture Diagram.png>)
