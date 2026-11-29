@@ -61,7 +61,7 @@ function App() {
 
                 </div>
              
-                <Map />
+                <Map crimes={crimes} />
 
             </div>
         
