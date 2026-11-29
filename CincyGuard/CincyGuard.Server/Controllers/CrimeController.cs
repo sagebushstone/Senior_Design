@@ -5,7 +5,7 @@ using CincyGuard.Server.Models;
 namespace CincyGuard.Server.Controllers;
 
 [ApiController]
-[Route("api/[controller]/[action]")]
+[Route("[action]")]
 public class CrimeController : ControllerBase
 {
     private readonly CrimeApiService _service;

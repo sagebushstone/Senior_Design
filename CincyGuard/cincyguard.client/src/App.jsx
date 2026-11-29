@@ -19,8 +19,8 @@ function App() {
 
             // Simulate an API call - try/catch block to handle errors
             try {
-                //const response = await fetch('/api/Crime/GetCrimeData');
-                const response = await fetch('https://localhost:7060/api/Crime/GetCrimeData')
+                //const response = await fetch('/GetCrimeData');
+                const response = await fetch('https://localhost:7060/GetCrimesByFilter')
                 const data = await response.json();
                 setCrimes(data);
 
