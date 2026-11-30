@@ -1,8 +1,6 @@
 ﻿#root {
-    max-width: 1280px;
-    margin: 0 auto;
-    padding: 2rem;
-    text-align: center;
+    width: 100vw;
+    height: 100vh;
 }
 
 th, td {
@@ -45,25 +43,32 @@ header{
     font-weight: bold;
 }
 
-.dashboard-container{
+.dashboard-container {
     display: flex;
-   
+    gap: 20px;
+    height: calc(100vh - 80px);
+
+    margin-top: 20px;
+    padding-left: 40px;
+    padding-right: 40px;
+    padding-bottom: 40px;
 }
 
 .left-panel {
     width: 350px;
     display: flex;
     flex-direction: column;
+    height: 100%;
 }
 
 .filters {
-    height: 300px;
-    overflow-y: auto;
+    padding-bottom: 10px;
 }
 
 .crime-details {
     flex: 1;
-    overflow-y: auto;
+    overflow-y: auto; /*scroll*/
+    min-height: 0;
 }
 
 .map {
